@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do or not To Do Tasks</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div id="user-profile">
+            <img id="user-pic" src="/asset/teacher1.png" alt="user profile photo">
+            <div id="user-info">
+                <span id="username">Fizan Tonberry</span>
+                <span id="user-position">Admin</span>
+            </div>
+        </div>
+        <div id="time-container"></div>
+    </header>
+    <main>
+        <div id="main-container">
+            <h1 id="todo-header">To Do List :</h1>
+            <div id="todo-list">
+                <span class="empty-text">Currently, there's nothing to do.</span>
+            </div>
+        </div>
+        <dialog id="completed-dialog">
+            <h1 id="completed-header">Completed Tasks :</h1>
+            <div id="completed-list"></div>
+            <button id="close-dialog-btn">Close</button>
+        </dialog>
+    </main>
+    <footer>
+        <div id="input-container">
+            <span id="input-title">Type a new tasks :</span>
+            <div id="input-form">
+                <input id="input-field" type="text" placeholder="input new task here">
+                <div class="priority-container">
+                    <label for="priority-level">Priority :</label>
+                    <select name="priority-level" id="priority">
+                        <option value="Low">Low</option>
+                        <option value="Medium">Medium</option>
+                        <option value="High">High</option>
+                    </select>
+                </div>
+            </div>
+            <div id="bottom-container">
+                <button id="create-btn">Create Tasks</button>
+                <button id="completed-btn">Completed</button>
+                <button id="remove-all-btn">Remove All Tasks</button>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
